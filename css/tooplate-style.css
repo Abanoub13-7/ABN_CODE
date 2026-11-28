@@ -1444,3 +1444,16 @@ button:focus-visible,
     opacity: 1;
   }
 }
+
+
+/* Projects display polish: 3 cards on wide screens, tighter image on phones, scroll-on-hover only with a pointer */
+.project-meta p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 575.98px) {
+  .project-info > a { aspect-ratio: 4 / 4.4; max-height: 400px; }
+  .project-meta { padding: var(--space-3); }
+  .project-meta h3 { font-size: 1.15rem; }
+}
+@media (hover: none) {
+  .project-info:hover { transform: none; }
+  .project-info:hover img { object-position: 50% 0%; transition-duration: 0s; }
+}
