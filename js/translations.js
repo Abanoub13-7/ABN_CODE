@@ -127,7 +127,11 @@ window.PORTFOLIO_TRANSLATIONS = {
     "experience.ebtDescription": "An installable Arabic web app for managing a primary-school Sunday school service. Servants record students and attendance on a phone, even with no connection, and back up to Google Drive.",
     "experience.ebtFeature1": "Student records and attendance",
     "experience.ebtFeature2": "Excel and PDF export, PIN lock",
-    "experience.ebtFeature3": "Google Drive backup and full offline use"
+    "experience.ebtFeature3": "Google Drive backup and full offline use",
+    "project.churchLink": "Open My Church Website project",
+    "project.churchAlt": "Mobile screenshot of the My Church dashboard with member statistics and a new attendance session button",
+    "project.churchName": "My Church Website",
+    "project.churchDescription": "Mobile dashboard interface for a church: members served, active and new members, upcoming events, open follow-up tasks, insights, and a button to start an attendance session."
   },
   "ar": {
     "meta.title": "أبانوب إسحق | مصمم مواقع ومطور واجهات أمامية",
@@ -256,6 +260,10 @@ window.PORTFOLIO_TRANSLATIONS = {
     "experience.ebtDescription": "تطبيق ويب عربي قابل للتثبيت لإدارة خدمة مدارس الأحد للمرحلة الابتدائية. يسجل الخدام المخدومين والحضور من الموبايل حتى بدون اتصال، ويحفظون نسخة احتياطية على جوجل درايف.",
     "experience.ebtFeature1": "سجل المخدومين والحضور",
     "experience.ebtFeature2": "تصدير إكسيل وPDF وقفل برقم سري",
-    "experience.ebtFeature3": "نسخ احتياطي على جوجل درايف وعمل كامل بدون إنترنت"
+    "experience.ebtFeature3": "نسخ احتياطي على جوجل درايف وعمل كامل بدون إنترنت",
+    "project.churchLink": "افتح مشروع موقع كنيستي",
+    "project.churchAlt": "لقطة شاشة للجوال للوحة تحكم موقع كنيستي مع إحصاءات المخدومين وزر جلسة حضور جديدة",
+    "project.churchName": "موقع كنيستي",
+    "project.churchDescription": "واجهة لوحة تحكم للجوال خاصة بكنيسة: المخدومون والخدام النشطون والجدد، والفعاليات القادمة، ومهام الافتقاد المفتوحة، وملخصات ذكية، وزر لبدء جلسة حضور."
   }
 };

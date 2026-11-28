@@ -26,7 +26,7 @@
     	items: 1,
 	    loop:true,
 	    margin:24,
-      responsive: { 992: { items: 2 } },
+      responsive: { 992: { items: 2 }, 1400: { items: 3 } },
 	    nav:true,
       dots:true,
       autoplay: !reduceMotionQuery.matches,
