@@ -34,46 +34,15 @@ skills in front-end development.
 
 ## 🚀 Featured Projects
 
-  -----------------------------------------------------------------------------------------------------
-  Project                 Description             Live Demo
-  ----------------------- ----------------------- -----------------------------------------------------
-  **CRUD Products**       A product-management    [View
-                          interface for creating  Portfolio](https://abanoub13-7.github.io/ABN_CODE/)
-                          and managing product    
-                          data, with search and   
-                          category filtering.     
-
-  **Church Management     A website concept for   [View
-  Website**               church information,     Portfolio](https://abanoub13-7.github.io/ABN_CODE/)
-                          community services,     
-                          schedules, and          
-                          event-related features. 
-
-  **Photo Artiste**       An art showcase         [View
-                          featuring portrait      Portfolio](https://abanoub13-7.github.io/ABN_CODE/)
-                          artwork and an          
-                          interactive gallery.    
-
-  **PrayAR**              An Arabic prayer-times  [Open PrayAR](https://prayar-123.vercel.app/)
-                          interface with city     
-                          selection and daily     
-                          prayer information.     
-
-  **Bride List**          An Arabic               [Open Bride List](https://bride-list.vercel.app/)
-                          wedding-preparation     
-                          checklist to organize   
-                          items and track         
-                          progress.               
-
-  **Juice Menu**          A mobile-friendly       [Open Juice
-                          digital menu for        Menu](https://juice-menu-eight.vercel.app/)
-                          browsing juice          
-                          categories and prices.  
-
-  **Devoo SaaS**          An Arabic landing page  [Open Devoo SaaS](https://devoosaas.vercel.app/)
-                          concept for home goods  
-                          and décor.              
-  -----------------------------------------------------------------------------------------------------
+| Project | Description | Link |
+|---|---|---|
+| **Khedmet Ebtedaay B** | Installable Arabic PWA for a primary-school Sunday school service, with attendance, Excel/PDF export, PIN lock, Drive backup and offline use. | [Open app](https://5edmetebtedaayb.vercel.app/) |
+| **CRUD Products** | Product management interface with search and category filtering. | [Open](https://abanoub13-7.github.io/products-/) |
+| **Photo Artiste** | Art showcase with portrait artwork and an interactive gallery. | [Open](https://abanoub13-7.github.io/photo-artiste/) |
+| **PrayAR** | Arabic prayer-times app with city selection. | [Open](https://prayar-123.vercel.app/) |
+| **Bride List** | Arabic wedding-preparation checklist with countdown and progress. | [Open](https://bride-list.vercel.app/) |
+| **Juice Menu** | Mobile digital menu with categories and prices. | [Open](https://menudemo-three.vercel.app/) |
+| **Devoo SaaS** | Arabic storefront landing page for home goods. | [Open](https://devoosaas.vercel.app/) |
 
 > Visit the [live portfolio](https://abanoub13-7.github.io/ABN_CODE/) to
 > explore the projects and access the latest links.
