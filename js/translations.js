@@ -31,10 +31,6 @@ window.PORTFOLIO_TRANSLATIONS = {
     "project.crudAlt": "Mobile screenshot of the CRUD Products management form and product table",
     "project.crudName": "CRUD Products",
     "project.crudDescription": "Product management interface with fields for title, price, taxes, ads, discount, count and category, plus a product table with search by title or category.",
-    "project.churchLink": "Open My Church Website project",
-    "project.churchAlt": "Mobile screenshot of the My Church dashboard with member statistics and a new attendance session button",
-    "project.churchName": "My Church Website",
-    "project.churchDescription": "Mobile dashboard interface for a church: members served, active and new members, upcoming events, open follow-up tasks, insights, and a button to start an attendance session.",
     "project.artistLink": "Open Photo Artiste project",
     "project.artistAlt": "Mobile screenshot of the Photo Artiste exhibition page with a portrait drawing slider",
     "project.artistName": "Photo Artiste",
@@ -121,7 +117,17 @@ window.PORTFOLIO_TRANSLATIONS = {
     "form.success": "FormSubmit accepted your message. Inbox delivery depends on completing recipient email activation with FormSubmit.",
     "form.networkFailure": "We couldn't send your message because of a network or service error. Please try again later or contact me using the details on this page.",
     "footer.copyright": "Copyright © 2025 Abanoub Eshak",
-    "footer.designedBy": "Designed by"
+    "footer.designedBy": "Designed by",
+    "project.ebtLink": "Open Khedmet Ebtedaay B project",
+    "project.ebtAlt": "Splash screen of the Khedmet Ebtedaay B app with the animated church logo",
+    "project.ebtName": "Khedmet Ebtedaay B",
+    "project.ebtDescription": "Installable Arabic web app (PWA) for a primary-school Sunday school service: students, attendance, Excel and PDF export, PIN lock, Google Drive backup and full offline use.",
+    "experience.ebtTitle": "Khedmet Ebtedaay B",
+    "experience.ebtTech": "Installable PWA, Vercel",
+    "experience.ebtDescription": "An installable Arabic web app for managing a primary-school Sunday school service. Servants record students and attendance on a phone, even with no connection, and back up to Google Drive.",
+    "experience.ebtFeature1": "Student records and attendance",
+    "experience.ebtFeature2": "Excel and PDF export, PIN lock",
+    "experience.ebtFeature3": "Google Drive backup and full offline use"
   },
   "ar": {
     "meta.title": "أبانوب إسحق | مصمم مواقع ومطور واجهات أمامية",
@@ -154,10 +160,6 @@ window.PORTFOLIO_TRANSLATIONS = {
     "project.crudAlt": "لقطة شاشة للجوال لنموذج إدارة المنتجات وجدول المنتجات",
     "project.crudName": "إدارة المنتجات (CRUD)",
     "project.crudDescription": "واجهة لإدارة المنتجات بحقول للعنوان والسعر والضرائب والإعلانات والخصم والكمية والفئة، مع جدول للمنتجات وبحث بالعنوان أو بالفئة.",
-    "project.churchLink": "افتح مشروع موقع كنيستي",
-    "project.churchAlt": "لقطة شاشة للجوال للوحة تحكم موقع كنيستي مع إحصاءات المخدومين وزر جلسة حضور جديدة",
-    "project.churchName": "موقع كنيستي",
-    "project.churchDescription": "واجهة لوحة تحكم للجوال خاصة بكنيسة: المخدومون والخدام النشطون والجدد، والفعاليات القادمة، ومهام الافتقاد المفتوحة، وملخصات ذكية، وزر لبدء جلسة حضور.",
     "project.artistLink": "افتح مشروع معرض الفنان (Photo Artiste)",
     "project.artistAlt": "لقطة شاشة للجوال لصفحة معرض Photo Artiste مع شريط صور لرسومات بورتريه",
     "project.artistName": "معرض الفنان (Photo Artiste)",
@@ -244,6 +246,16 @@ window.PORTFOLIO_TRANSLATIONS = {
     "form.success": "قبلت FormSubmit رسالتك. يعتمد وصولها إلى صندوق البريد على إكمال تفعيل عنوان المستلِم لدى FormSubmit.",
     "form.networkFailure": "تعذر إرسال رسالتك بسبب مشكلة في الشبكة أو الخدمة. يرجى المحاولة لاحقًا أو التواصل معي باستخدام بيانات الاتصال في هذه الصفحة.",
     "footer.copyright": "حقوق النشر © 2025 أبانوب إسحق",
-    "footer.designedBy": "صُمّم بواسطة"
+    "footer.designedBy": "صُمّم بواسطة",
+    "project.ebtLink": "افتح مشروع خدمة ابتدائي ب",
+    "project.ebtAlt": "شاشة افتتاح تطبيق خدمة ابتدائي ب مع شعار الكنيسة المتحرك",
+    "project.ebtName": "خدمة ابتدائي ب",
+    "project.ebtDescription": "تطبيق ويب عربي قابل للتثبيت لخدمة مدارس الأحد للمرحلة الابتدائية: المخدومون والحضور وتصدير إكسيل وPDF وقفل برقم سري ونسخ احتياطي على جوجل درايف وعمل كامل بدون إنترنت.",
+    "experience.ebtTitle": "خدمة ابتدائي ب",
+    "experience.ebtTech": "تطبيق ويب قابل للتثبيت، Vercel",
+    "experience.ebtDescription": "تطبيق ويب عربي قابل للتثبيت لإدارة خدمة مدارس الأحد للمرحلة الابتدائية. يسجل الخدام المخدومين والحضور من الموبايل حتى بدون اتصال، ويحفظون نسخة احتياطية على جوجل درايف.",
+    "experience.ebtFeature1": "سجل المخدومين والحضور",
+    "experience.ebtFeature2": "تصدير إكسيل وPDF وقفل برقم سري",
+    "experience.ebtFeature3": "نسخ احتياطي على جوجل درايف وعمل كامل بدون إنترنت"
   }
 };
