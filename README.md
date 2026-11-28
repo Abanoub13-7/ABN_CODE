@@ -36,6 +36,7 @@ skills in front-end development.
 
 | Project | Description | Link |
 |---|---|---|
+| **My Church Website** | Church management platform demo: members, events, attendance and follow-up. | [Open](https://abanoub13-7.github.io/church-platform6666/) |
 | **Khedmet Ebtedaay B** | Installable Arabic PWA for a primary-school Sunday school service, with attendance, Excel/PDF export, PIN lock, Drive backup and offline use. | [Open app](https://5edmetebtedaayb.vercel.app/) |
 | **CRUD Products** | Product management interface with search and category filtering. | [Open](https://abanoub13-7.github.io/products-/) |
 | **Photo Artiste** | Art showcase with portrait artwork and an interactive gallery. | [Open](https://abanoub13-7.github.io/photo-artiste/) |
