@@ -29,10 +29,6 @@
   "project.crudAlt": "Mobile screenshot of the CRUD Products management form and product table",
   "project.crudName": "CRUD Products",
   "project.crudDescription": "Product management interface with fields for title, price, taxes, ads, discount, count and category, plus a product table with search by title or category.",
-  "project.churchLink": "Open My Church Website project",
-  "project.churchAlt": "Mobile screenshot of the My Church dashboard with member statistics and a new attendance session button",
-  "project.churchName": "My Church Website",
-  "project.churchDescription": "Mobile dashboard interface for a church: members served, active and new members, upcoming events, open follow-up tasks, insights, and a button to start an attendance session.",
   "project.artistLink": "Open Photo Artiste project",
   "project.artistAlt": "Mobile screenshot of the Photo Artiste exhibition page with a portrait drawing slider",
   "project.artistName": "Photo Artiste",
@@ -119,5 +115,15 @@
   "form.success": "FormSubmit accepted your message. Inbox delivery depends on completing recipient email activation with FormSubmit.",
   "form.networkFailure": "We couldn't send your message because of a network or service error. Please try again later or contact me using the details on this page.",
   "footer.copyright": "Copyright © 2025 Abanoub Eshak",
-  "footer.designedBy": "Designed by"
+  "footer.designedBy": "Designed by",
+  "project.ebtLink": "Open Khedmet Ebtedaay B project",
+  "project.ebtAlt": "Splash screen of the Khedmet Ebtedaay B app with the animated church logo",
+  "project.ebtName": "Khedmet Ebtedaay B",
+  "project.ebtDescription": "Installable Arabic web app (PWA) for a primary-school Sunday school service: students, attendance, Excel and PDF export, PIN lock, Google Drive backup and full offline use.",
+  "experience.ebtTitle": "Khedmet Ebtedaay B",
+  "experience.ebtTech": "Installable PWA, Vercel",
+  "experience.ebtDescription": "An installable Arabic web app for managing a primary-school Sunday school service. Servants record students and attendance on a phone, even with no connection, and back up to Google Drive.",
+  "experience.ebtFeature1": "Student records and attendance",
+  "experience.ebtFeature2": "Excel and PDF export, PIN lock",
+  "experience.ebtFeature3": "Google Drive backup and full offline use"
 }
