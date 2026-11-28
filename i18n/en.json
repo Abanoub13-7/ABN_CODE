@@ -125,5 +125,9 @@
   "experience.ebtDescription": "An installable Arabic web app for managing a primary-school Sunday school service. Servants record students and attendance on a phone, even with no connection, and back up to Google Drive.",
   "experience.ebtFeature1": "Student records and attendance",
   "experience.ebtFeature2": "Excel and PDF export, PIN lock",
-  "experience.ebtFeature3": "Google Drive backup and full offline use"
+  "experience.ebtFeature3": "Google Drive backup and full offline use",
+  "project.churchLink": "Open My Church Website project",
+  "project.churchAlt": "Mobile screenshot of the My Church dashboard with member statistics and a new attendance session button",
+  "project.churchName": "My Church Website",
+  "project.churchDescription": "Mobile dashboard interface for a church: members served, active and new members, upcoming events, open follow-up tasks, insights, and a button to start an attendance session."
 }
